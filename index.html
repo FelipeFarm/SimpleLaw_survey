@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No Will? Get Your Options | SimpleLawTX</title>
+<meta name="description" content="Dealing with a loved one's home or accounts and there's no will? Answer 6 quick questions and our team will call you about your options.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#174642; --teal-deep:#0F302D; --gold:#FCB245; --pill:#FDD27F;
+    --rust:#A84726; --rust-soft:#FBE6D9; --sage:#2F6B5E; --sage-soft:#E2EFEA; --sky-soft:#E5EEF7; --sky:#2E5E8C;
+    --cream:#FDF6EC; --sand:#F4EBDC;
+    --ink:#1E2B2A; --muted:#5B6866; --line:#E6DDCF; --ok:#1F7A4D; --err:#B3261E;
+    --head:'Montserrat',system-ui,sans-serif; --body:'DM Sans',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:var(--body);color:var(--ink);background:#fff;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:var(--teal)}
+  img{display:block;max-width:100%}
+  h1,h2,h3{font-family:var(--head);color:var(--teal);line-height:1.2;margin:0}
+  .wrap{max-width:560px;margin:0 auto;padding:0 20px}
+  .wide{max-width:980px}
+  .center{text-align:center}
+
+  header{padding:16px 0;text-align:center;background:#fff;border-bottom:4px solid var(--gold)}
+  header img{height:38px;width:auto;display:inline-block}
+
+  /* HERO: photo + teal overlay, quiz card overlaps the bottom edge */
+  .hero-top{position:relative;color:#fff;padding:34px 0 128px;
+    background:linear-gradient(180deg,rgba(15,48,45,.82) 0%,rgba(15,48,45,.70) 55%,rgba(15,48,45,.88) 100%),url("assets/hero-house.jpg") center 40%/cover no-repeat}
+  .adline{display:inline-block;font-family:var(--head);font-weight:800;color:var(--teal);background:var(--pill);font-size:14px;padding:6px 14px;border-radius:999px;margin:0 0 14px}
+  .hero h1{color:#fff;font-weight:800;font-size:clamp(28px,5vw,40px);letter-spacing:-.01em;text-shadow:0 2px 18px rgba(0,0,0,.25)}
+  .hero h1 em{font-style:normal;color:var(--pill)}
+  .hero .sub{color:#E4EEEB;margin:14px auto 18px;max-width:30em}
+  .badge{display:inline-flex;gap:8px;align-items:center;background:var(--gold);color:var(--teal);font-weight:700;font-size:15px;padding:8px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+  .badge svg{width:16px;height:16px}
+  .hero-card{position:relative;margin-top:-104px;padding-bottom:36px}
+
+  /* QUIZ CARD */
+  .card{background:#fff;border:1px solid var(--line);border-top:6px solid var(--gold);border-radius:22px;box-shadow:0 22px 50px rgba(15,48,45,.20);padding:24px 22px 20px;text-align:left}
+
+  /* Embedded GHL survey */
+  .card.survey{background:none;border:0;box-shadow:none;padding:0;border-radius:0}
+  .card.survey iframe{display:block;min-height:440px}
+
+  /* Attorney strip under the card */
+  .atty{display:flex;align-items:center;gap:14px;justify-content:center;margin-top:22px;text-align:left}
+  .atty img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:center 15%;border:3px solid var(--gold)}
+  .atty b{display:block;color:var(--teal);font-size:15px}
+  .atty span{font-size:14px;color:var(--muted)}
+
+
+  .cta{display:block;width:100%;font-family:var(--head);font-weight:800;font-size:16px;letter-spacing:.05em;text-transform:uppercase;text-align:center;text-decoration:none;background:var(--teal);color:#fff;border:0;border-radius:12px;padding:17px;cursor:pointer;box-shadow:0 6px 0 var(--teal-deep);transition:transform .05s,box-shadow .05s}
+  .cta:active{transform:translateY(3px);box-shadow:0 3px 0 var(--teal-deep)}
+  .cta.gold{background:var(--gold);color:var(--teal);box-shadow:0 6px 0 #C98A2A}
+  .cta.gold:active{box-shadow:0 3px 0 #C98A2A}
+
+
+  /* SECTIONS */
+  section{padding:56px 0}
+  .alt{background:var(--cream)}
+  .eyebrow{display:inline-block;font-family:var(--head);font-weight:800;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--rust);margin-bottom:8px}
+  .sec-h{font-size:clamp(24px,3.6vw,32px);font-weight:800}
+  .sec-h::after{content:"";display:block;width:56px;height:5px;border-radius:9px;background:var(--gold);margin:14px auto 0}
+  .sec-p{color:var(--muted);margin:14px auto 0;max-width:34em}
+
+  .prices{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px;text-align:left}
+  .price{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 10px 28px rgba(15,48,45,.08)}
+  .price .ph{position:relative;aspect-ratio:16/9;background:var(--sand)}
+  .price .ph img{width:100%;height:100%;object-fit:cover}
+  .price .tag{position:absolute;left:14px;top:14px;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px}
+  .price .body{padding:20px 22px 24px}
+  .price h3{font-size:20px;margin:0 0 10px}
+  .price .amt{font-family:var(--head);font-weight:800;font-size:36px;line-height:1}
+  .price .amt small{font-family:var(--body);font-size:14px;font-weight:500;color:var(--muted);margin-left:6px}
+  .price p{margin:12px 0 0;font-size:15px;color:var(--muted)}
+  .price.p-home .tag{background:var(--gold);color:var(--teal)}
+  .price.p-home .amt{color:var(--rust)}
+  .price.p-acc .tag{background:var(--sage);color:#fff}
+  .price.p-acc .amt{color:var(--sage)}
+  .price.hl{outline:3px solid var(--gold);outline-offset:-1px}
+
+  .how{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;margin-top:30px;text-align:left}
+  .how .pic{border-radius:22px;overflow:hidden;position:relative;aspect-ratio:4/3;box-shadow:0 16px 40px rgba(15,48,45,.15)}
+  .how .pic img{width:100%;height:100%;object-fit:cover}
+  .how .pic::after{content:"";position:absolute;inset:auto 0 0 0;height:8px;background:linear-gradient(90deg,var(--gold),var(--rust),var(--sage))}
+  .steps{list-style:none;padding:0;margin:0;display:grid;gap:18px}
+  .steps li{display:flex;gap:16px;align-items:flex-start}
+  .steps .n{width:44px;height:44px;border-radius:50%;font-family:var(--head);font-weight:800;font-size:18px;display:grid;place-items:center;flex:none}
+  .steps li:nth-child(1) .n{background:var(--gold);color:var(--teal)}
+  .steps li:nth-child(2) .n{background:var(--sage);color:#fff}
+  .steps li:nth-child(3) .n{background:var(--rust);color:#fff}
+  .steps h3{font-size:18px;margin:2px 0 2px}
+  .steps p{margin:0;color:var(--muted);font-size:15.5px}
+
+  .fit{background:var(--sage-soft)}
+  .checks{list-style:none;padding:0;margin:26px auto 0;max-width:32em;text-align:left;display:grid;gap:12px}
+  .checks li{display:flex;gap:12px;align-items:center;background:#fff;border-radius:14px;padding:14px 16px;border-left:5px solid var(--sage)}
+  .checks li:nth-child(2n){border-left-color:var(--gold)}
+  .checks .ck{width:28px;height:28px;border-radius:50%;background:var(--sage);color:#fff;display:grid;place-items:center;flex:none}
+  .checks li:nth-child(2n) .ck{background:var(--gold);color:var(--teal)}
+  .checks svg{width:16px;height:16px}
+
+  .final{position:relative;color:#fff;padding:72px 0;
+    background:linear-gradient(180deg,rgba(15,48,45,.80),rgba(15,48,45,.88)),url("assets/final-family.jpg") center 60%/cover no-repeat}
+  .final h2{color:#fff;font-size:clamp(26px,4vw,36px);font-weight:800}
+  .final h2 em{font-style:normal;color:var(--pill)}
+  .final p{color:#E4EEEB;margin:12px 0 26px}
+  .final .call{display:block;margin-top:18px;color:#E4EEEB;font-size:15px}
+  .final .call a{color:var(--pill);font-weight:700}
+
+  footer{background:#F7F4EF;color:var(--muted);font-size:12.5px;line-height:1.5;padding:30px 0 40px;border-top:4px solid var(--gold)}
+  footer p{margin:0 0 8px}
+  footer h2{font-size:15px;margin-bottom:8px;color:var(--ink)}
+
+  @media (max-width:760px){
+    .prices,.how{grid-template-columns:1fr}
+    section{padding:44px 0}
+    .hero-top{padding:26px 0 118px}
+    .how{gap:24px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <a href="https://www.simplelawtx.com" aria-label="SimpleLawTX home"><img src="assets/logo.png" alt="SimpleLawTX" width="200" height="60"></a>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="hero-top landing-only">
+      <div class="wrap center">
+        <p class="adline" id="adline" hidden></p>
+        <h1 id="headline">Dealing with a loved one's home or accounts, and <em>there's no will?</em></h1>
+        <p class="sub">Answer 6 quick questions and our team will call you about your options.</p>
+        <span class="badge"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Flat fees from $1,300</span>
+      </div>
+    </div>
+    <div class="wrap center hero-card">
+      <div class="card survey" id="quiz">
+        <iframe src="https://link.simplelawtx.com/widget/survey/6plhbS6dwrP5V8jiVj09" style="border:none;width:100%;" scrolling="no" id="6plhbS6dwrP5V8jiVj09" title="SimpleLawTX: no-will options survey"></iframe>
+      </div>
+      <div class="atty landing-only">
+        <img src="assets/attorney.jpg" alt="Carey Worrell, founding attorney" width="56" height="56">
+        <div><b>Carey Worrell, Esq.</b><span>Founding attorney · Houston, TX</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="alt landing-only">
+    <div class="wrap wide center">
+      <div class="eyebrow">Simple, flat-fee options</div>
+      <h2 class="sec-h">You may not need a full probate case</h2>
+      <div class="prices">
+        <article class="price p-home" id="p-home">
+          <div class="ph"><img src="assets/card-heirship.jpg" alt="House keys next to a small model house" loading="lazy"><span class="tag">For a house or land</span></div>
+          <div class="body">
+            <h3>Affidavit of Heirship</h3>
+            <div class="amt">$1,300<small>filing fees included</small></div>
+            <p>Shows who inherited the home, so the family can sell, refinance or insure it.</p>
+          </div>
+        </article>
+        <article class="price p-acc" id="p-accounts">
+          <div class="ph"><img src="assets/card-small-estate.jpg" alt="Financial papers, a phone and a calculator on a table" loading="lazy"><span class="tag">For bank accounts &amp; vehicles</span></div>
+          <div class="body">
+            <h3>Small Estate Affidavit</h3>
+            <div class="amt">$3,000<small>flat fee</small></div>
+            <p>Can help release frozen accounts and transfer vehicle titles for smaller estates.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="landing-only">
+    <div class="wrap wide center">
+      <div class="eyebrow">How it works</div>
+      <h2 class="sec-h">Three simple steps</h2>
+      <div class="how">
+        <div class="pic"><img src="assets/step-paperwork.jpg" alt="A person signing a document" loading="lazy"></div>
+        <ol class="steps">
+          <li><span class="n">1</span><div><h3>Answer 6 questions</h3><p>It takes about a minute.</p></div></li>
+          <li><span class="n">2</span><div><h3>We call you</h3><p>We'll go over your options and the flat fee.</p></div></li>
+          <li><span class="n">3</span><div><h3>We do the paperwork</h3><p>Our attorneys prepare and file what's needed.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="fit landing-only">
+    <div class="wrap center">
+      <div class="eyebrow">Is this right for you?</div>
+      <h2 class="sec-h">When these options work best</h2>
+      <ul class="checks">
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>Your loved one didn't leave a will.</li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>They lived in Texas.</li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>The family agrees on who inherits.</li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></span>For accounts: everything except the home is worth $75,000 or less.</li>
+      </ul>
+      <p class="sec-p">Not sure? That's what the questions are for.</p>
+    </div>
+  </section>
+
+  <section class="final landing-only">
+    <div class="wrap center">
+      <h2>Let's get your family <em>unstuck</em></h2>
+      <p>6 quick questions, then a real person calls you.</p>
+      <a class="cta gold" href="#" data-start>Get my options</a>
+      <span class="call">or call <a href="tel:+12816976678" data-track="call_final">(281) 697-6678</a></span>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap wide">
+    <h2>Disclaimers</h2>
+    <p><strong>Attorney advertising.</strong> Responsible attorney: Carey Worrell, SimpleLawTX, Houston, TX.</p>
+    <p>This page is general information, not legal advice. Submitting this form doesn't create an attorney-client relationship. Prices are flat legal fees for the services described. Eligibility and total cost depend on your situation and are confirmed before any work begins.</p>
+    <p><a href="https://www.simplelawtx.com/privacy-policy/">Privacy Policy</a> · <a href="https://www.simplelawtx.com/sms-terms-and-conditions/">SMS Terms</a> · <a href="https://www.simplelawtx.com/legal-disclaimer/">Legal Disclaimer</a></p>
+    <p>© <span id="yr"></span> SimpleLawTX · (281) 697-6678</p>
+  </div>
+</footer>
+
+<script src="https://link.simplelawtx.com/js/form_embed.js"></script>
+<script>
+/* Ad message match: ?v=home or ?v=accounts (or utm_content=home|accounts) */
+const params = new URLSearchParams(location.search);
+const variant = (params.get("v") || params.get("utm_content") || "").toLowerCase();
+const VARIANTS = {
+  home: { headline: "Inherited a house without a will?", card: "p-home" },
+  accounts: { headline: "Bank froze a loved one's account?", card: "p-accounts" },
+};
+if (VARIANTS[variant]) {
+  const al = document.getElementById("adline"); al.textContent = VARIANTS[variant].headline; al.hidden = false;
+  const c = document.getElementById(VARIANTS[variant].card);
+  c.classList.add("hl"); c.parentNode.prepend(c);
+}
+
+/* Pass UTMs, fbclid and gclid through to the GHL survey so the lead keeps its ad source */
+if (location.search) {
+  const f = document.getElementById("6plhbS6dwrP5V8jiVj09");
+  f.src += (f.src.includes("?") ? "&" : "?") + location.search.slice(1);
+}
+
+/* Buttons further down scroll back up to the survey */
+document.addEventListener("click", e => {
+  if (e.target.closest("[data-start]")) {
+    e.preventDefault();
+    document.getElementById("quiz").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+});
+
+document.getElementById("yr").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
